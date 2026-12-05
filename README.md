@@ -59,10 +59,9 @@ $\textcolor{#E8DDB5}{\text{˚ ༘♡ ⋆｡˚
 
 ![image](https://github.com/Gatita-here/Gatita-here/blob/69b689e8d5510f671b4fc466ccb882883dd0177f/Ba%C5%9Fl%C4%B1ks%C4%B1z131_20261122135828.png)
 
-$\textcolor{#C192B6}{\text{DECO MY TREE}}$
 
 
-[![ ](https://i.ibb.co/N2KDmsyL/Ba-l-ks-z133-20261129182544.png)](https://decomytree.link/send-message?tree=2HXMHGUY&l=tr)
+
 
 $\color{#9084A4}{\text{PT's grox }}$
 
