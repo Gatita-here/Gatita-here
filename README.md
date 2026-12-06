@@ -65,7 +65,9 @@ $\color{#9084A4}{\text{PT's grox }}$
 [pt-fandom](https://github.com/pt-fandom) ♡ 
 [pt-fashion](https://github.com/pt-fashion) ♡ 
 [pt-everypony](https://github.com/pt-everypony) ♡ 
-[pt-heavyfictkin](https://github.com/pt-heavyfictkin)
+[pt-heavyfictkin](https://github.com/pt-heavyfictkin) ♡ 
+[pt-hall-of-fans](https://github.com/pt-hall-of-fans)
+
 
 ㅤㅤㅤㅤ ㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤ
