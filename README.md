@@ -81,4 +81,6 @@ $\color{#E8DDB5}{\text{Devesful is life bro}}$
 
 ![image](https://github.com/Gatita-here/Gatita-here/blob/18483a3a31717da500b670851be61b46b604f318/Ba%C5%9Fl%C4%B1ks%C4%B1z135_20261207020158.png)
 
+
+
 </div>
