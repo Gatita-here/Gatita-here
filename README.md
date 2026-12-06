@@ -8,15 +8,14 @@
 
 ![image](https://github.com/Gatita-here/Gatita-here/blob/86b7775f6618f40245149ed81a3ef8685e633d30/Ba%C5%9Fl%C4%B1ks%C4%B1z98%20(1).png)
 
-<a href="https://open.spotify.com/track/1c2AFg2WpURtpsOTMr6ZBX">
-  <img src="https://img.shields.io/badge/♫_Fame_is_a_Gun-Addison_Rae-191919?style=flat-square&logo=spotify&logoColor=1DB954">
-</a>
 
 
  ![gif](f9129ff6f32b45b3a4fdba0683397a9f.gif)
  
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-
+<a href="https://open.spotify.com/track/1c2AFg2WpURtpsOTMr6ZBX">
+  <img src="https://img.shields.io/badge/♫_Fame_is_a_Gun-Addison_Rae-191919?style=flat-square&logo=spotify&logoColor=1DB954">
+</a>
 
 
 <table>
