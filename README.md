@@ -5,7 +5,6 @@
  
  ୨୧ ︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶ ୨୧
  
-![image](https://github.com/Gatita-here/Gatita-here/blob/f6058491340c6de75fce8734648698bbc33e379a/Ba%C5%9Fl%C4%B1ks%C4%B1z131_20261122135516.png)
 
  
 
