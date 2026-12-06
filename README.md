@@ -66,6 +66,6 @@ $\color{#9084A4}{\text{PT's grox }}$
 
  $\color{#9084A4}{\text{That's not all; I only remember these because I deleted everything else before}}$
 
-![image](https://github.com/Gatita-here/Gatita-here/blob/d1b3fed69473a59c7a2bd4adddc608c188fea02b/Ba%C5%9Fl%C4%B1ks%C4%B1z135_20261206130808.png)
+
 
 </div>
