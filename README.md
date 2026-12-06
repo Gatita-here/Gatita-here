@@ -65,6 +65,16 @@ $\textcolor{#E8DDB5}{\text{˚ ༘♡ ⋆｡˚
 
 $\color{#9084A4}{\text{PT's grox }}$
 
+[casinotown](https://github.com/casinotown)
+[paw-town](https://github.com/paw-town)
+[pt-fandom](https://github.com/pt-fandom)
+[pt-fashion](https://github.com/pt-fashion)
+[pt-everypony](https://github.com/pt-everypony)
+[pt-heavyfictkin](https://github.com/pt-heavyfictkin)
+
+ $\color{#9084A4}{\text{That's not all; I only remember these because I deleted everything else before😴}}$
+
+ 
 ![image](https://github.com/Gatita-here/Gatita-here/blob/f91b229097104a6a1ff25631468de0b407c72138/Ba%C5%9Fl%C4%B1ks%C4%B1z131_20261122144439.png)
 
 
