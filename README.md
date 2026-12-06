@@ -37,6 +37,8 @@ $\textcolor{#B9A9C4}{\text{𝑴𝒆 𝒕𝒐}}$
 
 $\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}$
 
+![image](https://github.com/Gatita-here/Gatita-here/blob/5a55c64d99609c8ff81e24820c8ddec10a12f12a/Ba%C5%9Fl%C4%B1ks%C4%B1z135_20261206132844.png)
+
 </td>
 </tr>
 </table>
