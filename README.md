@@ -23,19 +23,21 @@
 <tr>
 <td align="center">
 
-$\textcolor{#AABBAA}{\text{hi I'm gatita / elf  }}$
+$\textcolor{#AABBAA}{\text{𝑰𝒇 𝑰 𝒘𝒂𝒔 𝑻𝒉𝒆 𝑴𝒐𝒐𝒏}}$
 
-$\textcolor{#AABBAA}{\text{cudcomf and int Always}}$
+$\textcolor{#AABBAA}{\text{𝒘𝒐𝒖𝒍𝒅 𝒀𝒐𝒖}}$
 
-$\textcolor{#929F91}{\text{dnc my skins}}$
+$\textcolor{#929F91}{\text{𝒔𝒕𝒊𝒍𝒍 𝒍𝒐𝒐𝒌 𝒇𝒐𝒓 𝑻𝒉𝒆 𝑺𝒕𝒂𝒓𝒔?}}$
 
 <br> $\textcolor{#E8DDB5}{\text{୭ ˚. ୨୧ ˖ ࣪ ꒰ა ໒꒱}}$
 
 
-$\textcolor{#B9A9C4}{\text{I am very sensitive about my country, pls stop saying "Turkey" bro}}$
+$\textcolor{#B9A9C4}{\text{
+𝑶𝒏𝒍𝒚 𝒊𝒇 𝒀𝒐𝒖 𝑷𝒓𝒐𝒎𝒊𝒔𝒆}}$
 
+$\textcolor{#B9A9C4}{\text{𝑴𝒆 𝒕𝒐}}$
 
-$\textcolor{#C58F9D}{\text{MY ENGLISH IS TERRIBLE THAT'S WHY I SOMETIMES REPLY LATE}}$
+$\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}$
 
 </td>
 </tr>
