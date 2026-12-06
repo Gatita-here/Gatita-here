@@ -71,7 +71,7 @@ $\color{#9084A4}{\text{PT's grox }}$
 [pt-everypony](https://github.com/pt-everypony) ♡ 
 [pt-heavyfictkin](https://github.com/pt-heavyfictkin)
 
- $\color{#9084A4}{\text{That's not all; I only remember these because I deleted everything else before😴}}$
+ $\color{#9084A4}{\text{That's not all; I only remember these because I deleted everything else before}}$
 
 ![image](https://github.com/Gatita-here/Gatita-here/blob/11953d627740b3105349aaaf9180fe31dd8829bf/Ba%C5%9Fl%C4%B1ks%C4%B1z136_20261206125050.png)
 
