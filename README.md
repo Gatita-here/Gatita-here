@@ -44,7 +44,7 @@ $\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}
 </table>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
  
-
+![image](https://github.com/Gatita-here/Gatita-here/blob/d1b3fed69473a59c7a2bd4adddc608c188fea02b/Ba%C5%9Fl%C4%B1ks%C4%B1z135_20261206130808.png)
 
 
 [![Types](https://readme-typing-svg.demolab.com/?font=Courier+New&size=25&duration=2200&pause=700&color=C192B6&center=true&vCenter=true&width=500&height=50&repeat=true&lines=Please+don%27t+go..%3BI'LL+EAT+YOU+WHOLE..%3BI+love+you+so..%3BI+love+you+so..?%3F)](https://git.io/typing-svg)
