@@ -1,4 +1,4 @@
-<div align="center">
+
 
 [![Hits](https://hits.sh/github.com/Gatita-here.svg?label=🧁&extraCount=2000&color=C192B6&labelColor=E8DDB5)](https://hits.sh/github.com/Gatita-here/)
  
@@ -37,4 +37,3 @@ $\color{#9084A4}{\text{PT's grox }}$
 
 
 
-</div>
