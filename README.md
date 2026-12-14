@@ -1,6 +1,6 @@
 
 
-[![Hits](https://hits.sh/github.com/Gatita-here.svg?label=🧁&extraCount=2000&color=C192B6&labelColor=E8DDB5)](https://hits.sh/github.com/Gatita-here/)
+[![Hits](https://hits.sh/github.com/Gatita-here.svg?label=ㅤㅤㅤㅤㅤ&extraCount=2000&color=C192B6&labelColor=E8DDB5)](https://hits.sh/github.com/Gatita-here/)
  
  
  
@@ -31,7 +31,7 @@ $\color{#9084A4}{\text{PT's grox }}$
 
 ㅤㅤㅤㅤ ㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ      ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤ     ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 
 
