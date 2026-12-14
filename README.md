@@ -5,7 +5,6 @@
  
  ୨୧ ︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶ ୨୧
  
-![image](https://github.com/Gatita-here/Gatita-here/blob/61bec3081d363ece38907a675de586348b4353a9/Ba%C5%9Fl%C4%B1ks%C4%B1z135_20261206132719.png)
 
 <a href="https://open.spotify.com/track/1c2AFg2WpURtpsOTMr6ZBX">
   <img src="https://img.shields.io/badge/♫_Fame_is_a_Gun-Addison_Rae-191919?style=flat-square&logo=spotify&logoColor=1DB954">
