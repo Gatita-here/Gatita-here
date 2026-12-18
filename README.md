@@ -53,14 +53,14 @@ $\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}
 
 $\color{#9084A4}{\text{PT's grox }}$
 
-$\textcolor{#929F91}{\text{[casinotown](https://github.com/casinotown) ♡ 
+[casinotown](https://github.com/casinotown) ♡ 
 [paw-town](https://github.com/paw-town) ♡ 
 [pt-fandom](https://github.com/pt-fandom) ♡ 
 [pt-fashion](https://github.com/pt-fashion) ♡ 
 [pt-everypony](https://github.com/pt-everypony) ♡ 
 [pt-heavyfictkin](https://github.com/pt-heavyfictkin) ♡ 
 [pt-hall-of-fans](https://github.com/pt-hall-of-fans) ♡ 
-[ponychievements](https://github.com/ponychievements)}}$
+[ponychievements](https://github.com/ponychievements)
 
 
 
