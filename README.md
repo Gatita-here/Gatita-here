@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/♫_Fame_is_a_Gun-Addison_Rae-191919?style=flat-square&logo=spotify&logoColor=1DB954">
 </a>
 
- ![gif](f9129ff6f32b45b3a4fdba0683397a9f.gif)
+ 
  
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
@@ -45,7 +45,7 @@ $\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}
  
 
 
-![image](https://github.com/Gatita-here/Gatita-here/blob/37ddcb930de95f4efd516726fca49570e1972478/Ba%C5%9Fl%C4%B1ks%C4%B1z136_20261206124652.png)
+
 
 
 [![Types](https://readme-typing-svg.demolab.com/?font=Courier+New&size=30&duration=2200&pause=700&color=C192B6&center=true&vCenter=true&width=500&height=50&repeat=true&lines=Please+don%27t+go..%3BI'LL+EAT+YOU+WHOLE..%3BI+love+you+so..%3BI+love+you+so..?%3F)](https://git.io/typing-svg)
@@ -53,7 +53,7 @@ $\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}
 
 
 
-![image](https://github.com/Gatita-here/Gatita-here/blob/3cc478cbd23c580c0f2f6527d1baf4af4b607694/Ba%C5%9Fl%C4%B1ks%C4%B1z136_20261206124556.png)
+
 
 
 
@@ -74,7 +74,6 @@ $\color{#9084A4}{\text{PT's grox }}$
 ㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ      ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
-![image](https://github.com/Gatita-here/Gatita-here/blob/2e55325a03e59015008612f0f6d03ce37f2dc21f/Ba%C5%9Fl%C4%B1ks%C4%B1z135_20261206133557.png)
 
 
 
