@@ -48,7 +48,7 @@ $\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}
 
 
 
-[![Types](https://readme-typing-svg.demolab.com/?font=Courier+New&size=25&duration=2400&pause=700&color=C192B6&center=true&vCenter=true&width=500&height=50&repeat=true&lines=Its.%3Ball.%3Byours..%3F)](https://git.io/typing-svg)
+[![Types](https://readme-typing-svg.demolab.com/?font=Courier+New&size=30&duration=2200&pause=700&color=C192B6&center=true&vCenter=true&width=500&height=50&repeat=true&lines=Its..%3Ball..%3Byours...3F)](https://git.io/typing-svg)
 
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![image](https://github.com/Gatita-here/Gatita-here/blob/3c8abd4c373b5264d0ae387d2fcf54bf8b3e19a0/Ba%C5%9Fl%C4%B1ks%C4%B1z142_20261219022502.png)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
