@@ -4,7 +4,7 @@
  
  
  ୨୧ ︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶ ୨୧
- 
+ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 <a href="https://open.spotify.com/track/1c2AFg2WpURtpsOTMr6ZBX">
   <img src="https://img.shields.io/badge/♫_Fame_is_a_Gun-Addison_Rae-191919?style=flat-square&logo=spotify&logoColor=1DB954">
@@ -40,22 +40,25 @@ $\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}
 </td>
 </tr>
 </table>
-
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
  
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![image](https://github.com/Gatita-here/Gatita-here/blob/3c8abd4c373b5264d0ae387d2fcf54bf8b3e19a0/Ba%C5%9Fl%C4%B1ks%C4%B1z142_20261219022502.png)ㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
-
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 
 [![Types](https://readme-typing-svg.demolab.com/?font=Courier+New&size=30&duration=2100&pause=700&color=C192B6&center=true&vCenter=true&width=500&height=50&repeat=true&lines=Its..%3Ball..%3Byours..)](https://git.io/typing-svg)
 
+ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 <p align="center">
   <img src="telescope_transparent_readme.gif" width="250">
- ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ 
 </p>
-$\color{#9084A4}{\text{PT's grox }}$ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+$\color{#9084A4}{\text{PT's grox }}$
+
+
 
 [casinotown](https://github.com/casinotown) ♡ 
 [paw-town](https://github.com/paw-town) ♡ 
