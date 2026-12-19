@@ -6,8 +6,14 @@
  ୨୧ ︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶ ୨୧
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
-<a href="https://open.spotify.com/track/1c2AFg2WpURtpsOTMr6ZBX">
-  <img src="https://img.shields.io/badge/♫_Fame_is_a_Gun-Addison_Rae-191919?style=flat-square&logo=spotify&logoColor=1DB954">
+<a href="https://open.spotify.com/track/4jYxgZKmi4QsVlfn6ZmJeM">
+  <img src="https://i.scdn.co/image/ab67616d0000b273" width="55">
+  <br>
+  ♫ Pork Soda
+  <br>
+  Glass Animals
+  <br>
+  <img src="https://img.shields.io/badge/PLAY_ON_SPOTIFY-1DB954?style=flat-square&logo=spotify&logoColor=white">
 </a>
 
 ![image](https://github.com/Gatita-here/Gatita-here/blob/a574a7f1c8684a23c736bb2a2d160fa604285ebc/Ba%C5%9Fl%C4%B1ks%C4%B1z142_20261219022140.png)
