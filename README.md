@@ -4,7 +4,9 @@
  
  
  ୨୧ ︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶ ୨୧
- ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<a href="https://open.spotify.com/search/Pork%20Soda%20Glass%20Animals">
+  <img src="https://img.shields.io/badge/♫_Pork_Soda-Glass_Animals-191919?style=flat-square&logo=spotify&logoColor=1DB954">
+</a>ㅤㅤ
 
 ![image](https://github.com/Gatita-here/Gatita-here/blob/a574a7f1c8684a23c736bb2a2d160fa604285ebc/Ba%C5%9Fl%C4%B1ks%C4%B1z142_20261219022140.png)
 ㅤㅤㅤㅤㅤㅤㅤ
