@@ -56,7 +56,7 @@ $\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}
   <img src="telescope_transparent_readme.gif" width="250">
 </p>
 
-$\textcolor{#9084A4}{\text{PT's grox}}$
+$\textcolor{#929F91}{\text{PT's grox}}$
 
 [casinotown](https://github.com/casinotown) ♡ 
 [paw-town](https://github.com/paw-town) ♡ 
