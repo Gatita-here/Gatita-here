@@ -67,9 +67,9 @@ $\textcolor{#E8DDB5}{\text{PT's grox}}$
 
 
 
-ㅤㅤㅤㅤ ㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ      ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-
+![image](https://github.com/Gatita-here/Gatita-here/blob/7f23ef943f4091fc1b1f324ead0627d798e7d437/Ba%C5%9Fl%C4%B1ks%C4%B1z142_20261220010706.png)ㅤㅤㅤㅤㅤㅤㅤㅤㅤ      ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+$\textcolor{#C58F9D}{\text{LOVE YA TWIN !! }}$
+[K1R5MM5N](https://github.com/K1R5MM5N) 
 
 
 
