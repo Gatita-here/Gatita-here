@@ -2,8 +2,6 @@
 
 [![Hits](https://hits.sh/github.com/Gatita-here.svg?label=🧁&extraCount=2000&color=C192B6&labelColor=E8DDB5)](https://hits.sh/github.com/Gatita-here/)
  
- 
- ୨୧ ︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶ ୨୧
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 ![image](https://github.com/Gatita-here/Gatita-here/blob/a574a7f1c8684a23c736bb2a2d160fa604285ebc/Ba%C5%9Fl%C4%B1ks%C4%B1z142_20261219022140.png)
