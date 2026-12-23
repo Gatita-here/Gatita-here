@@ -49,7 +49,7 @@ $\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 <p align="center">
-  <img src="telescope_transparent_readme.gif" width="250">
+  <img src="telescope_transparent_readme.gif" width="30">
 </p>
 
 
