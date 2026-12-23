@@ -49,12 +49,9 @@ $\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 <p align="center">
-  <img src="telescope_transparent_readme.gif" width="30">
+  <img src="telescope_transparent_readme.gif" width="50">
 </p>
 
-
-
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 ![image](https://github.com/Gatita-here/Gatita-here/blob/7f23ef943f4091fc1b1f324ead0627d798e7d437/Ba%C5%9Fl%C4%B1ks%C4%B1z142_20261220010706.png)ㅤㅤㅤㅤㅤㅤㅤㅤㅤ      ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 $\textcolor{#C58F9D}{\text{LOVE YA TWIN !! }}$
