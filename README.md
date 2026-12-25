@@ -7,7 +7,7 @@
 
 <img src="https://github.com/GroxMCYT/GroxMCYT/blob/3c7cc2a3f708bcbefc054632d99592af2c117bfb/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261223223507.png" width="70">
 ㅤㅤㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤ
+ㅤㅤㅤㅤㅤㅤㅤhttps://elliott.atabook.org/
 ㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤ
 
