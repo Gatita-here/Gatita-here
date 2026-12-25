@@ -47,7 +47,7 @@ $\textcolor{#6F8B2C}{\text{If yu follow me I'll follow yu back from my other acc
 
 <a href="https://elliott.atabook.org/">atabook</a>
 
-
+<img src="https://github.com/Gatita-here/Gatita-here/blob/1550c1f0218c4a09178a5d54f74fa8deb22f3430/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261225230647.png" width="100">
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
