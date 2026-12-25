@@ -5,7 +5,7 @@
  
 ![image](https://github.com/Gatita-here/Gatita-here/blob/6c934ea7cec58cfb22ed7ce432df30dfe877bc36/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261225224226.png) ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
-<img src="https://github.com/GroxMCYT/GroxMCYT/blob/3c7cc2a3f708bcbefc054632d99592af2c117bfb/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261223223507.png" width="70"> 
+
 ㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤ
 
@@ -16,6 +16,8 @@
 <tr>
 <td align="center">
 
+ <img src="https://github.com/GroxMCYT/GroxMCYT/blob/3c7cc2a3f708bcbefc054632d99592af2c117bfb/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261223223507.png" width="70"> 
+ 
 $\textcolor{#8B2C6C}{\text{hi call me gatita}}$
 $\textcolor{#6F8B2C}{\text{cudcomf ENC}}$
 $\textcolor{#8B2C6C}{\text{always any INT}}$
