@@ -20,7 +20,7 @@
 $\textcolor{#8B2C6C}{\text{hi call me gatita}}$
 $\textcolor{#6F8B2C}{\text{cudcomf ENC}}$
 $\textcolor{#8B2C6C}{\text{always any INT}}$
-$\textcolor{#8B2C6C}{\text{hi My birthday is coming up🥺 (January 1 shh) can yu sign my ata🙏🏻}}$
+$\textcolor{#8B2C6C}{\text{hi My birthday is coming up (January 1 shh) can yu sign my ata I'm beg}}$
 $\textcolor{#6F8B2C}{\text{If yu follow me I'll follow yu back from my other account zz}}$
 
 
