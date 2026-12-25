@@ -39,7 +39,7 @@ $\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
 
-
+![image](https://github.com/Gatita-here/Gatita-here/blob/31c7bae23e0a6704fd899fdc4c02595819e064b1/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261225225215.png)
 
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
