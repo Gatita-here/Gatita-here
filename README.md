@@ -14,6 +14,9 @@
 <td align="center">
 
 $\textcolor{#8B2C6C}{\text{hi call me gatita}}$
+$\textcolor{#6F8B2C}{\text{cudcomf ENC}}$
+$\textcolor{#8B2C6C}{\text{always any INT}}$
+$\textcolor{#8B2C6C}{\text{uh What else should I write vro}}$
 
 <img src="https://github.com/Gatita-here/Gatita-here/blob/0d14ed98f4f18303bbeaf809f7b542f565740ab8/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261225225438.png" width="70">
 
