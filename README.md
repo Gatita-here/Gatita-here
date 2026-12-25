@@ -7,7 +7,7 @@
 ![image](https://github.com/Gatita-here/Gatita-here/blob/65beb27d165d39fb7194e0098d6c730f006ad5f9/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261225224226.png)
 ㅤㅤㅤㅤㅤㅤㅤ
 
-
+<img src="https://github.com/GroxMCYT/GroxMCYT/blob/3c7cc2a3f708bcbefc054632d99592af2c117bfb/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261223223507.png" width="70">
 
 <table>
 <tr>
