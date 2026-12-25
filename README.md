@@ -4,7 +4,7 @@
  
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
-![image](https://github.com/Gatita-here/Gatita-here/blob/a574a7f1c8684a23c736bb2a2d160fa604285ebc/Ba%C5%9Fl%C4%B1ks%C4%B1z142_20261219022140.png)
+![image](https://github.com/Gatita-here/Gatita-here/blob/65beb27d165d39fb7194e0098d6c730f006ad5f9/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261225224226.png)
 ㅤㅤㅤㅤㅤㅤㅤ
 
 
