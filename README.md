@@ -1,7 +1,6 @@
 <div align="center">
 
 [![Hits](https://hits.sh/github.com/Gatita-here.svg?label=grox&extraCount=2000&color=8B2C6C&labelColor=6F8B2C)](https://hits.sh/github.com/Gatita-here/)
- ㅤㅤㅤㅤㅤㅤㅤ
  
 ![image](https://github.com/Gatita-here/Gatita-here/blob/6c934ea7cec58cfb22ed7ce432df30dfe877bc36/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261225224226.png) ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
