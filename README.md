@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Hits](https://hits.sh/github.com/Gatita-here.svg?label=🧁&extraCount=2000&color=C192B6&labelColor=E8DDB5)](https://hits.sh/github.com/Gatita-here/)
+[![Hits](https://hits.sh/github.com/Gatita-here.svg?label=grox&extraCount=2000&color=8B2C6C&labelColor=6F8B2C)](https://hits.sh/github.com/Gatita-here/)
  
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
@@ -13,23 +13,9 @@
 <tr>
 <td align="center">
 
-$\textcolor{#AABBAA}{\text{𝑰𝒇 𝑰 𝒘𝒂𝒔 𝑻𝒉𝒆 𝑴𝒐𝒐𝒏}}$
+$\textcolor{#8B2C6C}{\text{hi call me gatita}}$
 
-$\textcolor{#AABBAA}{\text{𝒘𝒐𝒖𝒍𝒅 𝒀𝒐𝒖}}$
-
-$\textcolor{#929F91}{\text{𝒔𝒕𝒊𝒍𝒍 𝒍𝒐𝒐𝒌 𝒇𝒐𝒓 𝑻𝒉𝒆 𝑺𝒕𝒂𝒓𝒔?}}$
-
-<br> $\textcolor{#E8DDB5}{\text{୭ ˚. ୨୧ ˖ ࣪ ꒰ა ໒꒱}}$
-
-
-$\textcolor{#B9A9C4}{\text{
-𝑶𝒏𝒍𝒚 𝒊𝒇 𝒀𝒐𝒖 𝑷𝒓𝒐𝒎𝒊𝒔𝒆}}$
-
-$\textcolor{#B9A9C4}{\text{𝑴𝒆 𝒕𝒐}}$
-
-$\textcolor{#C58F9D}{\text{𝑺𝒉𝒊𝒏𝒆 𝑭𝒐𝒓𝒆𝒗𝒆𝒓..}}$
-
-
+<img src="https://github.com/Gatita-here/Gatita-here/blob/0d14ed98f4f18303bbeaf809f7b542f565740ab8/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261225225438.png" width="70">
 
 </td>
 </tr>
