@@ -31,16 +31,9 @@ $\textcolor{#6F8B2C}{\text{If yu follow me I'll follow yu back from my other acc
 </table>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
  ㅤㅤㅤㅤㅤㅤㅤ
- ㅤㅤㅤㅤㅤㅤㅤ
- ㅤㅤㅤㅤㅤㅤㅤ
- ㅤㅤㅤㅤㅤㅤㅤ
- ㅤㅤㅤㅤㅤㅤㅤ
  
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-
-
-
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![image](https://github.com/Gatita-here/Gatita-here/blob/0349cb887d7245bcf7282c7e5b4ed8d0e7e15016/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261227204601.png)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+ 
+![image](https://github.com/Gatita-here/Gatita-here/blob/0349cb887d7245bcf7282c7e5b4ed8d0e7e15016/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20261227204601.png)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
  
 
 
