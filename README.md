@@ -40,6 +40,6 @@ $\textcolor{#8B2C6C}{\text{son}}$
 <a href="https://elliott.atabook.org/">atabook</a>
 
 
-<u><strong>I wish I had never been born.</strong></u>
+<u><strong>I wish I had never been born.The more I live, the lonelier I become</strong></u>
 
 </div>
