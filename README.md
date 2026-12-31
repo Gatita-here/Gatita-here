@@ -50,6 +50,12 @@ $\textcolor{#8B2C6C}{\text{son}}$
 
   [bloodiedafterglow](https://github.com/bloodiedafterglow)
 
+
+![image](https://github.com/Gatita-here/Gatita-here/blob/a5268922ac9677cef790dbbf15cff35113abdcf1/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20270101012808.png)
+
+  [That-Mob](https://github.com/That-Mob)
+
+  
 </details>
 
 
