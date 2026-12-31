@@ -55,6 +55,11 @@ $\textcolor{#8B2C6C}{\text{son}}$
 
   [That-Mob](https://github.com/That-Mob)
 
+
+![image](https://github.com/Gatita-here/Gatita-here/blob/8b2c96ff095b83caa756439ac44713f0197a81e6/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20270101012959.png)
+
+
+   [chanceforgotdebtt](https://github.com/chanceforgotdebtt)
   
 </details>
 
