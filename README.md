@@ -60,7 +60,17 @@ $\textcolor{#8B2C6C}{\text{son}}$
 
 
    [chanceforgotdebtt](https://github.com/chanceforgotdebtt)
-  
+
+
+  ![image](https://github.com/Gatita-here/Gatita-here/blob/bde82c54f13c9b2ff0c32d68eb2dc01f52f6f44d/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20270101013039.png)
+
+   [pupphen](https://github.com/pupphen)
+
+
+
+
+
+   
 </details>
 
 
