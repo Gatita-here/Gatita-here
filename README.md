@@ -67,7 +67,9 @@ $\textcolor{#8B2C6C}{\text{son}}$
    [pupphen](https://github.com/pupphen)
 
 
+![image](https://github.com/Gatita-here/Gatita-here/blob/a754f690c03c1febe19964b5f208a289b7ebbd9c/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20270101012530.png)
 
+  [octopusdevil](https://github.com/octopusdevil)
 
 
    
