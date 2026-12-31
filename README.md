@@ -43,8 +43,13 @@ $\textcolor{#8B2C6C}{\text{son}}$
  ㅤㅤㅤㅤㅤㅤㅤ
  ㅤㅤㅤㅤㅤㅤㅤ
  ㅤㅤㅤㅤㅤㅤㅤ
- 
-<u><strong>I wish I had never been born.</strong></u>
+ <details>
+<summary>୨୧ MY BD !</summary>
+
+  
+
+</details>
+
 
 
 
