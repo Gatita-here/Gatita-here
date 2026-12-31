@@ -81,6 +81,8 @@ $\textcolor{#8B2C6C}{\text{son}}$
 
    [TheL4stHope](https://github.com/TheL4stHope)
 
+   ![image](https://github.com/Gatita-here/Gatita-here/blob/3adb90e7423409fc34ff3093601392fff5f0f8fb/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20270101013258.png)
+
    
 </details>
 
