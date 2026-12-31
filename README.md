@@ -39,9 +39,13 @@ $\textcolor{#8B2C6C}{\text{son}}$
 
 <a href="https://elliott.atabook.org/">atabook</a>
 
-
+ㅤㅤㅤㅤㅤㅤㅤ
+ ㅤㅤㅤㅤㅤㅤㅤ
+ ㅤㅤㅤㅤㅤㅤㅤ
+ ㅤㅤㅤㅤㅤㅤㅤ
+ 
 <u><strong>I wish I had never been born.</strong></u>
 
-<h2><u>The more I live, the lonelier I become</u></h2>
+
 
 </div>
