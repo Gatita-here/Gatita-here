@@ -46,7 +46,9 @@ $\textcolor{#8B2C6C}{\text{son}}$
  <details>
 <summary>୨୧ MY BD !</summary>
 
-  
+![image](https://github.com/Gatita-here/Gatita-here/blob/15f39bec38e7a1abc4b0779d483cdbbd425f8b46/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20270101011825.png)
+
+  [bloodiedafterglow](https://github.com/bloodiedafterglow)
 
 </details>
 
