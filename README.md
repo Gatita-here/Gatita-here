@@ -71,7 +71,9 @@ $\textcolor{#8B2C6C}{\text{son}}$
 
   [octopusdevil](https://github.com/octopusdevil)
 
+![image](https://github.com/Gatita-here/Gatita-here/blob/401c6331c3ee89b677bf185787ea421b13542e26/Ba%C5%9Fl%C4%B1ks%C4%B1z143_20270101012338.png) 
 
+[entuna108](https://github.com/entuna108)
    
 </details>
 
